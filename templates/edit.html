@@ -1,0 +1,10 @@
+{% extends 'layout.html' %}
+{% block content %}
+
+<form method="POST" action="/update/{{ task.id }}">
+    <input type="text" name="title" value="{{ task.title }}" class="form-control mb-2" required>
+    <textarea name="description" class="form-control mb-2">{{ task.description }}</textarea>
+    <button class="btn btn-primary">Update Task</button>
+</form>
+
+{% endblock %}
